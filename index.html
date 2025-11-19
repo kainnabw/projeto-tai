@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para a Taii</title>
+
+  <!-- Fonte romântica e elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    section {
+      width: 100%;
+      min-height: 100vh;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      color: #b066ff;
+      font-weight: 300;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      max-width: 700px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin: 10px auto;
+      padding: 0 10px;
+    }
+
+    /* IMAGENS PADRÃO */
+    .img-real {
+      width: 90%;
+      max-width: 450px;
+      height: auto;
+      max-height: 60vh;
+      object-fit: contain;
+      margin: 20px auto;
+      border-radius: 20px;
+      display: block;
+      box-shadow: 0 8px 30px rgba(117,26,255,0.2);
+    }
+
+    /* IMAGEM ESPECIAL DA PRIMEIRA CONVERSA */
+    .img-conversa {
+      width: 95%;
+      max-width: 650px;
+      height: auto;
+      object-fit: contain;
+      margin: 30px auto;
+      border-radius: 25px;
+      padding: 10px;
+      background: rgba(255,255,255,0.05);
+      box-shadow: 0 10px 40px rgba(176,102,255,0.35);
+      animation: aparecer 1.5s ease-out;
+      display: block;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* TYPEWRITER */
+    .typewriter {
+      display: inline-block;
+      overflow: hidden;
+      border-right: .15em solid #b066ff;
+      white-space: nowrap;
+      animation: typing 3s steps(20, end) forwards, blink .7s infinite;
+      font-size: 2.5rem;
+      font-family: 'Great Vibes', cursive;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      from { border-color: transparent; }
+      to { border-color: #b066ff; }
+    }
+
+    /* RESPONSIVIDADE PARA CELULAR */
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2rem; }
+      p { font-size: 1rem; }
+      section { padding: 40px 10px; }
+      .img-real { max-width: 95%; max-height: 45vh; }
+      .img-conversa { max-width: 95%; }
+      .typewriter { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Abertura -->
+  <section>
+    <h1 id="frase-animada"></h1>
+    <p>E a nossa historia começou no dia 7 de outubro.</p>
+
+    <!-- PRIMEIRA IMAGEM EM DESTAQUE -->
+    <img src="imagens/print primeira conversa.jpeg" alt="" class="img-conversa">
+  </section>
+
+   <section>
+    <h1>e aos pouquinhos a gente foi se conhecendo</h1>
+    <p>e cada dia que passava... a cada batida do meu coração meu amor por ti aumentava :) </p>
+  </section>
+
+  <!-- Primeiro beijo -->
+  <section>
+    <h1>O primeiro beijo</h1>
+    <p>Não demorou muito... e foi perfeito, na praça atrás da academia... e ali nosso amor floreceu em forma de beijo.</p>
+    <img src="imagens/imagem beijo.jpeg" alt="" class="img-conversa">
+  </section>
+
+  <!-- Sobre ela -->
+  <section>
+    <h1>Sobre ela...</h1>
+    <p>Carinhosa. Atenciosa. Paciente.</p>
+    <p>Sempre me deseja um bom trabalho e me lembra de comer direitinho como um verdadeiro anjinho.</p>
+    <img src="imagens/imagem almoco.jpeg" alt="" class="img-real">
+  </section>
+
+  <!-- Vocês dois -->
+  <section>
+    <h1>Sobre nós</h1>
+    <p>Nossa química bateu forte. A gente se ama muitoo.</p>
+    <p>Sinceramente não imagino minha vida sem ti </p>
+    <img src="imagens/imagem no espelho academia.jpeg" alt="" class="img-real">
+    <img src="imagens/imagem na praca.jpeg" alt="" class="img-real">
+  </section>
+
+  <!-- Músicas -->
+  <section>
+    <h1>Nossas músicas... até nisso combinamos</h1>
+    <img src="imagens/tim maia.jpg" alt="" class="img-real">
+    <img src="imagens/iwanna.jpg" alt="" class="img-real">
+    <p>O primeiro "eu te amo" foi muito marcante...</p>
+  </section>
+
+   <!-- Franz Kafka -->
+  <section>
+    <h1>Franz Kafka</h1>
+    <p style="font-style: italic; font-size: 1.3rem; max-width: 800px;">
+      “Amo-te mais do que posso dizer. E amo-te mesmo quando não te digo.”
+    </p>
+    <p style="margin-top: 5px; font-size: 1rem; opacity: 0.7;">
+      — Franz Kafka
+    </p>
+  </section>
+
+
+  <section>
+    <h1>Deus nos abençoou sempre </h1>
+    <p style="font-style: italic; font-size: 1.3rem; max-width: 800px;">
+     "Assim, eles já não são dois, mas sim uma só carne. Portanto, o que Deus uniu, ninguém o separe". 
+    </p>
+    <p style="margin-top: 5px; font-size: 1rem; opacity: 0.7;">
+      — Mateus 19:6
+    </p>
+  </section>
+
+  <!-- Pedido -->
+  <section>
+    <h1>Taii...</h1>
+    <div style="height:900px;"></div>
+    <div class="typewriter">você</div>
+    <div style="height:900px;"></div>
+  </section>
+
+  <script>
+    const frase = "Toda história de amor começa em um momento simples...";
+    const elemento = document.getElementById("frase-animada");
+    const palavras = frase.split(" ");
+    let index = 0;
+
+    function mostrarPalavra() {
+      if (index < palavras.length) {
+        elemento.innerHTML += palavras[index] + " ";
+        index++;
+        setTimeout(mostrarPalavra, 350);
+      }
+    }
+    mostrarPalavra();
+  </script>
+
+</body>
+</html>

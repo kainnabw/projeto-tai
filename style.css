@@ -1,0 +1,52 @@
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #0b0b0e;
+  color: #f5f5f5;
+  overflow-x: hidden;
+}
+
+#background-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(50,0,80,0.6) 10%, transparent 100%);
+  animation: pulse 6s infinite alternate;
+  z-index: -1;
+}
+
+@keyframes pulse {
+  from { opacity: 0.6; }
+  to { opacity: 0.3; }
+}
+
+.intro {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 1.8em;
+}
+
+.image-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.placeholder {
+  border: 2px dashed #a86bf0;
+  padding: 40px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 90%;
+}
+
+.final-message {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.space {
+  height: 200vh;
+}
